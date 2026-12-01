@@ -22,7 +22,7 @@ export default function Contact() {
 
       <div className="contact-layout">
         <p className="contact-intro reveal-item">
-          Open to New Grad roles — graduating May 2027 — in{' '}
+          Open to roles in{' '}
           <em>Machine Learning</em>, <em>Software Engineering</em>, and <em>Data Science</em>.
         </p>
 
@@ -47,7 +47,6 @@ export default function Contact() {
 
       <footer className="page-footer">
         <span>University of Michigan, Ann Arbor</span>
-        <span>Expected May 2027</span>
       </footer>
     </div>
   )

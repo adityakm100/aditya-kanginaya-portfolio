@@ -78,7 +78,7 @@ export default function Experience() {
       </div>
 
       <footer className="page-footer">
-        <span>University of Michigan — B.S.E. Data Science, Expected May 2027</span>
+        <span>University of Michigan — B.S.E. Data Science</span>
         <span>GPA 3.63 / 4.0</span>
       </footer>
     </div>
